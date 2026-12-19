@@ -1,7 +1,8 @@
 # Ride Apache iOS port
 
 Port the Android app Ride Apache (`RideApache.apk`, cr.apachenav.app v3.1.7) to iPhone with the same behavior.
-Status: **in progress** — T1–T6 implemented and compile-verified; T7 (device test) next.
+Status: **paused by the user** — T1–T6 implemented and compile-verified; resume when the user says so. Next: T7 device test, then the pending gaps below.
+User's bike: **Apache RTR 160 4V** → choose model "RTR 160" (`model = 1`, TFT 160 protocol over TVSM, XOR key 235 with 234 fallback; Android log: "Tablero nuevo de la RTR 160 4V detectado (TVSM)"). If its dash exposes service 00005500 instead, the classic protocol is used automatically.
 Analysis of the Android app: `docs/android-analysis.md`. Decompiled source: `reference/android-decompiled/`.
 
 ## Specs
@@ -57,3 +58,12 @@ Analysis of the Android app: `docs/android-analysis.md`. Decompiled source: `ref
 - T6 core (worker): SOS, crash, fuel, oil, settings keys, recorder formatter; 104 tests pass. Java corrections to the analysis doc: crash divisor 9.81; km/L blend kept only in (8, 90); tank accepted in (3, 40). `Core/.build` had been committed by mistake in 0c6e7a0; untracked (already in .gitignore).
 - Platform glue (worker): Services/ BikeBLE, LocationService, NavService, SafetyService, FileTripStore, AppModel; Info.plist with background modes + usage strings. Compile-verified with xtool; untested on device. UUIDs verified vs Android: classic 00005500/5502/5503/5504-d102-11e1-9b23-000240198212, TVSM 5456534d-5647-5341-5342-454e544f5251 + write 00005352-0000-1000-8000-00805f9b34fb. Not ported: dash test modes, Parking.save on disconnect, OsmAnd/Waze. Time-sensitive notification likely downgraded on a free Apple ID. T5 must build the bike picker (`discovered`/`pair`) and present `MessageComposeView` for `safety.pendingSos`.
 - T5 (worker): SwiftUI screens (home, navegar, moto, model picker, avisos, ajustes, viaje, sos, crash, tecnico). Compile-verified; dist/RideApache.ipa built (debug, unsigned). Gaps: no route preview before Iniciar, scan = forget+connect, no CallKit/data recorder/parking-save services, Ronin/Jupiter model ids assumed (both blocked status 2), BikeData max counters not resettable. Next: T7 device test via SideStore.
+- L9 (user): "guarda todo para cuando te diga seguir avanzando con lo que falta, mi moto es una apache 160 4v" → paused. Evidence: BikeService$3 logs model==1 TVSM as RTR 160 4V; the picker label "RTR 160 2V (tablero conectado)" is misleading — rename it in ModelPickerView to "RTR 160 4V" when resuming.
+
+## Resume checklist (pending)
+
+1. T7: install dist/RideApache.ipa with SideStore; test permissions, Navegar (Spanish steps), scan/connect the 160 4V, clock/rider on dash, arrows during a route, background with screen off. Ask for Técnico log captures.
+2. Rename the model picker entry to "RTR 160 4V" (model 1).
+3. Service gaps: route preview before Iniciar (NavService), scan-only without forget (BikeBLE), parking save on disconnect, data recorder service, resettable BikeData max counters, CallKit call-state alert.
+4. Validate decompiler reconstructions on the real dash: keep310 byte 9 for 160 (AM=1), NavParser keyword lists, parking refine rule.
+5. Push the local commits after 23d0013 (user runs `git push`).
