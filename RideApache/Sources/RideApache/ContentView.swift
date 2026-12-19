@@ -1,41 +1,73 @@
+import MessageUI
 import RideApacheCore
 import SwiftUI
-import MapKit
 
-/// T1 spike: proves MapKit links and routes with the xtool toolchain.
+/// Root: navigation stack of pages, crash cover and SOS compose sheet.
 struct ContentView: View {
-    @State private var lines: [String] = ["Ride Apache"]
-    @State private var loading = false
+    @Environment(AppModel.self) private var model
+    @AppStorage(CfgKey.accent) private var accent = 0
+    @State private var path: [AppRoute] = []
 
     var body: some View {
-        NavigationStack {
-            List(Array(lines.enumerated()), id: \.offset) { _, line in
-                Text(line)
-            }
-            .navigationTitle("Ride Apache")
-            .toolbar {
-                Button(loading ? "…" : "Probar ruta") { Task { await probe() } }
-                    .disabled(loading)
-            }
+        NavigationStack(path: $path) {
+            HomeView(path: $path)
+                .navigationDestination(for: AppRoute.self) { route in
+                    destination(route)
+                }
+        }
+        .tint(Theme.accent(accent))
+        .preferredColorScheme(.dark)
+        .fullScreenCover(isPresented: .constant(model.safety.countdownLeft >= 0)) {
+            CrashView()
+        }
+        .sheet(isPresented: sosBinding) {
+            SosComposeSheet()
         }
     }
 
-    private func probe() async {
-        loading = true
-        defer { loading = false }
-        let request = MKDirections.Request()
-        request.source = MKMapItem(placemark: MKPlacemark(
-            coordinate: CLLocationCoordinate2D(latitude: 9.9281, longitude: -84.0907)))
-        request.destination = MKMapItem(placemark: MKPlacemark(
-            coordinate: CLLocationCoordinate2D(latitude: 9.9341, longitude: -84.0877)))
-        request.transportType = .automobile
-        do {
-            let response = try await MKDirections(request: request).calculate()
-            guard let route = response.routes.first else { lines = ["Sin ruta"]; return }
-            lines = ["\(Int(route.distance)) m, \(Int(route.expectedTravelTime / 60)) min"]
-                + route.steps.map { "\(Int($0.distance)) m · \($0.instructions)" }
-        } catch {
-            lines = ["Error: \(error.localizedDescription)"]
+    private var sosBinding: Binding<Bool> {
+        Binding(
+            get: { model.safety.pendingSos != nil },
+            set: { if !$0 { model.safety.completeSos() } })
+    }
+
+    @ViewBuilder
+    private func destination(_ route: AppRoute) -> some View {
+        switch route {
+        case .navegar: NavegarView()
+        case .moto: MotoView()
+        case .modelo: ModelPickerView()
+        case .avisos: AvisosView()
+        case .ajustes: AjustesView(path: $path)
+        case .viaje: ViajeView()
+        case .sos: SosView()
+        case .tecnico: TecnicoView()
+        }
+    }
+}
+
+/// Presents `MessageComposeView` for `safety.pendingSos`; completeSos() runs when it closes.
+struct SosComposeSheet: View {
+    @Environment(AppModel.self) private var model
+
+    var body: some View {
+        if let plan = model.safety.pendingSos {
+            if MFMessageComposeViewController.canSendText() {
+                MessageComposeView(recipients: plan.recipients.map(\.phone), body: plan.message) { _ in
+                    model.safety.completeSos()
+                }
+                .ignoresSafeArea()
+            } else {
+                VStack(spacing: 16) {
+                    Text("Este iPhone no puede enviar SMS").font(.headline)
+                    Text(plan.message).font(.footnote).foregroundStyle(Theme.gray)
+                    ShareLink(item: plan.message) { Text("Compartir mensaje") }
+                        .buttonStyle(BigButtonStyle())
+                    Button("Continuar") { model.safety.completeSos() }
+                        .buttonStyle(BigButtonStyle(tint: Theme.soft))
+                }
+                .padding()
+            }
         }
     }
 }

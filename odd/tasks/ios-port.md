@@ -1,7 +1,7 @@
 # Ride Apache iOS port
 
 Port the Android app Ride Apache (`RideApache.apk`, cr.apachenav.app v3.1.7) to iPhone with the same behavior.
-Status: **in progress** (T1 done; pure Core logic for T2, T3, T4 done; T6 core in progress; app glue for BLE/nav/GPS + T5 UI pending).
+Status: **in progress** — T1–T6 implemented and compile-verified; T7 (device test) next.
 Analysis of the Android app: `docs/android-analysis.md`. Decompiled source: `reference/android-decompiled/`.
 
 ## Specs
@@ -56,3 +56,4 @@ Analysis of the Android app: `docs/android-analysis.md`. Decompiled source: `ref
 - Decompiler reconstructions to validate on a real dash: keep310 byte 9 for 160 (AM=1 assumed); NavParser keyword lists for slight/straight/arrive; Parking refine condition (accuracy <= first+5 m or first older than 2 min).
 - T6 core (worker): SOS, crash, fuel, oil, settings keys, recorder formatter; 104 tests pass. Java corrections to the analysis doc: crash divisor 9.81; km/L blend kept only in (8, 90); tank accepted in (3, 40). `Core/.build` had been committed by mistake in 0c6e7a0; untracked (already in .gitignore).
 - Platform glue (worker): Services/ BikeBLE, LocationService, NavService, SafetyService, FileTripStore, AppModel; Info.plist with background modes + usage strings. Compile-verified with xtool; untested on device. UUIDs verified vs Android: classic 00005500/5502/5503/5504-d102-11e1-9b23-000240198212, TVSM 5456534d-5647-5341-5342-454e544f5251 + write 00005352-0000-1000-8000-00805f9b34fb. Not ported: dash test modes, Parking.save on disconnect, OsmAnd/Waze. Time-sensitive notification likely downgraded on a free Apple ID. T5 must build the bike picker (`discovered`/`pair`) and present `MessageComposeView` for `safety.pendingSos`.
+- T5 (worker): SwiftUI screens (home, navegar, moto, model picker, avisos, ajustes, viaje, sos, crash, tecnico). Compile-verified; dist/RideApache.ipa built (debug, unsigned). Gaps: no route preview before Iniciar, scan = forget+connect, no CallKit/data recorder/parking-save services, Ronin/Jupiter model ids assumed (both blocked status 2), BikeData max counters not resettable. Next: T7 device test via SideStore.
