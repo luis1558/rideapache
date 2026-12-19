@@ -1,7 +1,7 @@
 # Ride Apache iOS port
 
 Port the Android app Ride Apache (`RideApache.apk`, cr.apachenav.app v3.1.7) to iPhone with the same behavior.
-Status: **in progress** (T1 done; T2 next).
+Status: **in progress** (T1 done; pure Core logic for T2, T3, T4 done; T6 core in progress; app glue for BLE/nav/GPS + T5 UI pending).
 Analysis of the Android app: `docs/android-analysis.md`. Decompiled source: `reference/android-decompiled/`.
 
 ## Specs
@@ -51,3 +51,6 @@ Analysis of the Android app: `docs/android-analysis.md`. Decompiled source: `ref
 - L7 (user): "antes la idea es encontrar una alternativa gratis a lo de navegacion no tengo dinero para pagar 25 usd" → options: MapKit, Ferrostar+OSM, Mapbox (needs card). User chose **MapKit**. S5, T1, T3 and risks rewritten.
 - L8 (user): "ya hice el repo en git"; xtool login failed (anisette server 502) so SDK installed with `xtool sdk install Xcode_27.3.xip`; unsigned IPA is signed by SideStore. User: "arranca T1 ... encargate tu de escoger la mejor decision".
 - T1 evidence: `scripts/build-ipa.sh` builds `dist/RideApache.ipa` (arm64 Mach-O, MapKit linked) on Linux. Needs env `unset XDG_*`, `APPIMAGE_EXTRACT_AND_RUN=1` only in sandboxed shells. `zip` missing → bsdtar fallback. GitHub Actions workflow is unvalidated. MapKit route spike compiled but not run on a device.
+- Core progress: T2 pure part (frames, crypto, write queue, dash session) bf1f69c; T3 NavParser + sendNav policy 4d27b43, guidance engine 21669ab; T4 TripTracker + parking 2362aae. 65 tests pass on Linux. Pending for T2-T4: CoreBluetooth/CoreLocation/MapKit glue in RideApache/ (compile-only).
+- Incident: session killed by Linux OOM during a swift compile; recovered, nothing lost. Tests now run with `ulimit -v 6000000; swift test -j 1 --scratch-path .build`.
+- Decompiler reconstructions to validate on a real dash: keep310 byte 9 for 160 (AM=1 assumed); NavParser keyword lists for slight/straight/arrive; Parking refine condition (accuracy <= first+5 m or first older than 2 min).
