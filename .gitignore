@@ -6,3 +6,4 @@ RideApache/.swiftpm/
 RideApache/.bsp/
 RideApache/xtool/
 .DS_Store
+Core/.build/

@@ -2,12 +2,12 @@ import Foundation
 
 /// Live data from characteristic 5501 (Apache classic only). Port of BikeData.rx.
 public struct BikeData: Sendable, Equatable {
-    public var speed = 255
-    public var rpm = 255
-    public var z = 255
-    public var p = 255
-    public var odo3 = 255          // 24-bit odometer, unit 0.1 km
-    public var odo2 = 255
+    public var speed = -1
+    public var rpm = -1
+    public var z = -1
+    public var p = -1
+    public var odo3 = -1          // 24-bit odometer, unit 0.1 km (-1 = unknown; the decompiler printed -1 as 255)
+    public var odo2 = -1
     public var maxSpeed = 0
     public var maxRpm = 0
     /// Millisecond timestamps of the last 'A' frame / last 'O' frame (0 = never).

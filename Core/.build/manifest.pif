@@ -5,11 +5,11 @@
       "name" : "RideApacheCore",
       "path" : "/home/luis/Documentos/Proyectos/rideapache/Core",
       "projects" : [
-        "8e02de984d87c1d2aecba6d2fbcc20725f0ed4b34415516c9a97802fd825745f",
+        "fd557125fc051c5885c543d158287a0ca06a1779b20afb0aeca041cef8f7223a",
         "5232c3daaa163496d87c3c3fd12f95797155f2b4c1944cd0285c29586fb8c398"
       ]
     },
-    "signature" : "0afdd29d2968548086e9a66c9736630914f13585f419c40926cb1526b1a06cd6",
+    "signature" : "57a1977327b85273a20eafc0f3c567b3c6dc54fe2ae795a113b1569ae1397335",
     "type" : "workspace"
   },
   {
@@ -207,8 +207,48 @@
               {
                 "fileType" : "sourcecode.swift",
                 "guid" : "PACKAGE:core::MAINGROUP::REF_2::REF_0",
-                "name" : "SmokeTests.swift",
-                "path" : "SmokeTests.swift",
+                "name" : "BLE/FramesTests.swift",
+                "path" : "BLE/FramesTests.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_2::REF_1",
+                "name" : "BLE/SessionTests.swift",
+                "path" : "BLE/SessionTests.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_2::REF_2",
+                "name" : "Nav/GuidanceTests.swift",
+                "path" : "Nav/GuidanceTests.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_2::REF_3",
+                "name" : "Nav/NavControllerTests.swift",
+                "path" : "Nav/NavControllerTests.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_2::REF_4",
+                "name" : "Nav/NavParserTests.swift",
+                "path" : "Nav/NavParserTests.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_2::REF_5",
+                "name" : "Trip/TripTests.swift",
+                "path" : "Trip/TripTests.swift",
                 "sourceTree" : "<group>",
                 "type" : "file"
               }
@@ -224,8 +264,88 @@
               {
                 "fileType" : "sourcecode.swift",
                 "guid" : "PACKAGE:core::MAINGROUP::REF_3::REF_0",
-                "name" : "Core.swift",
-                "path" : "Core.swift",
+                "name" : "BLE/BikeData.swift",
+                "path" : "BLE/BikeData.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_3::REF_1",
+                "name" : "BLE/Checksum.swift",
+                "path" : "BLE/Checksum.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_3::REF_2",
+                "name" : "BLE/DashSession.swift",
+                "path" : "BLE/DashSession.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_3::REF_3",
+                "name" : "BLE/Frames.swift",
+                "path" : "BLE/Frames.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_3::REF_4",
+                "name" : "BLE/Model.swift",
+                "path" : "BLE/Model.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_3::REF_5",
+                "name" : "BLE/Text.swift",
+                "path" : "BLE/Text.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_3::REF_6",
+                "name" : "BLE/WriteQueue.swift",
+                "path" : "BLE/WriteQueue.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_3::REF_7",
+                "name" : "Nav/Guidance.swift",
+                "path" : "Nav/Guidance.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_3::REF_8",
+                "name" : "Nav/NavController.swift",
+                "path" : "Nav/NavController.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_3::REF_9",
+                "name" : "Nav/NavParser.swift",
+                "path" : "Nav/NavParser.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_3::REF_10",
+                "name" : "Trip/TripTracker.swift",
+                "path" : "Trip/TripTracker.swift",
                 "sourceTree" : "<group>",
                 "type" : "file"
               }
@@ -241,8 +361,88 @@
               {
                 "fileType" : "sourcecode.swift",
                 "guid" : "PACKAGE:core::MAINGROUP::REF_4::REF_0",
-                "name" : "Core.swift",
-                "path" : "Core.swift",
+                "name" : "BLE/BikeData.swift",
+                "path" : "BLE/BikeData.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_4::REF_1",
+                "name" : "BLE/Checksum.swift",
+                "path" : "BLE/Checksum.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_4::REF_2",
+                "name" : "BLE/DashSession.swift",
+                "path" : "BLE/DashSession.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_4::REF_3",
+                "name" : "BLE/Frames.swift",
+                "path" : "BLE/Frames.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_4::REF_4",
+                "name" : "BLE/Model.swift",
+                "path" : "BLE/Model.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_4::REF_5",
+                "name" : "BLE/Text.swift",
+                "path" : "BLE/Text.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_4::REF_6",
+                "name" : "BLE/WriteQueue.swift",
+                "path" : "BLE/WriteQueue.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_4::REF_7",
+                "name" : "Nav/Guidance.swift",
+                "path" : "Nav/Guidance.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_4::REF_8",
+                "name" : "Nav/NavController.swift",
+                "path" : "Nav/NavController.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_4::REF_9",
+                "name" : "Nav/NavParser.swift",
+                "path" : "Nav/NavParser.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:core::MAINGROUP::REF_4::REF_10",
+                "name" : "Trip/TripTracker.swift",
+                "path" : "Trip/TripTracker.swift",
                 "sourceTree" : "<group>",
                 "type" : "file"
               }
@@ -266,16 +466,16 @@
       "projectIsPackage" : "true",
       "projectName" : "RideApacheCore",
       "targets" : [
-        "6268211cc5fbedba8971357df409ff56653e01f8d046ee31a8399eda4129725a",
+        "29df1be582e303664ef13c997a3858b0fcb55d27f7fe0ca0aec0d53e93b37983",
         "5c4c2e737da3709bd38b31495f23ec75fd6c4f6e2d9caab2eb09eee35fe64b13",
         "f508d909ee2929071f3c56083f9545f41521066927282629fce30e5a574cb806",
         "912ba5304a2921d3bcaf3b45a8740fc50d0aca5abf45d0314884e9bb971550a5",
-        "e69e224f3021abcc98079d13417d1862b5a4205ee510fdde3035283f20a8e154",
-        "61f31ec4a45f233e5341d65b40aecdb6f0d2b55a56e09d283e320a1e0d750cd4",
+        "4c35aede22dcf2545b813413071e9e890a60c3caa7e066dde48fe763605c348d",
+        "3ceda93f13916243f02338f70d502ed6a6bb38b707d7fdad75b9bbe5e4dc5f05",
         "f016410de02f7bde0f864a5f2141e87a2e1165f585f5baf3108697b26eb36868"
       ]
     },
-    "signature" : "8e02de984d87c1d2aecba6d2fbcc20725f0ed4b34415516c9a97802fd825745f",
+    "signature" : "fd557125fc051c5885c543d158287a0ca06a1779b20afb0aeca041cef8f7223a",
     "type" : "project"
   },
   {
@@ -458,6 +658,51 @@
 
               ],
               "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_2::REF_1",
+              "guid" : "PACKAGE-PRODUCT:core_RideApacheCoreTests.RideApacheCoreTests::BUILDPHASE_0::1",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_2::REF_2",
+              "guid" : "PACKAGE-PRODUCT:core_RideApacheCoreTests.RideApacheCoreTests::BUILDPHASE_0::2",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_2::REF_3",
+              "guid" : "PACKAGE-PRODUCT:core_RideApacheCoreTests.RideApacheCoreTests::BUILDPHASE_0::3",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_2::REF_4",
+              "guid" : "PACKAGE-PRODUCT:core_RideApacheCoreTests.RideApacheCoreTests::BUILDPHASE_0::4",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_2::REF_5",
+              "guid" : "PACKAGE-PRODUCT:core_RideApacheCoreTests.RideApacheCoreTests::BUILDPHASE_0::5",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
             }
           ],
           "guid" : "PACKAGE-PRODUCT:core_RideApacheCoreTests.RideApacheCoreTests::BUILDPHASE_0",
@@ -501,7 +746,7 @@
       "productTypeIdentifier" : "com.apple.product-type.bundle.unit-test",
       "type" : "standard"
     },
-    "signature" : "6268211cc5fbedba8971357df409ff56653e01f8d046ee31a8399eda4129725a",
+    "signature" : "29df1be582e303664ef13c997a3858b0fcb55d27f7fe0ca0aec0d53e93b37983",
     "type" : "target"
   },
   {
@@ -842,6 +1087,96 @@
 
               ],
               "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_3::REF_1",
+              "guid" : "PACKAGE-TARGET:RideApacheCore::BUILDPHASE_0::1",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_3::REF_2",
+              "guid" : "PACKAGE-TARGET:RideApacheCore::BUILDPHASE_0::2",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_3::REF_3",
+              "guid" : "PACKAGE-TARGET:RideApacheCore::BUILDPHASE_0::3",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_3::REF_4",
+              "guid" : "PACKAGE-TARGET:RideApacheCore::BUILDPHASE_0::4",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_3::REF_5",
+              "guid" : "PACKAGE-TARGET:RideApacheCore::BUILDPHASE_0::5",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_3::REF_6",
+              "guid" : "PACKAGE-TARGET:RideApacheCore::BUILDPHASE_0::6",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_3::REF_7",
+              "guid" : "PACKAGE-TARGET:RideApacheCore::BUILDPHASE_0::7",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_3::REF_8",
+              "guid" : "PACKAGE-TARGET:RideApacheCore::BUILDPHASE_0::8",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_3::REF_9",
+              "guid" : "PACKAGE-TARGET:RideApacheCore::BUILDPHASE_0::9",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_3::REF_10",
+              "guid" : "PACKAGE-TARGET:RideApacheCore::BUILDPHASE_0::10",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
             }
           ],
           "guid" : "PACKAGE-TARGET:RideApacheCore::BUILDPHASE_0",
@@ -868,7 +1203,7 @@
       "productTypeIdentifier" : "org.swift.product-type.library.static",
       "type" : "standard"
     },
-    "signature" : "e69e224f3021abcc98079d13417d1862b5a4205ee510fdde3035283f20a8e154",
+    "signature" : "4c35aede22dcf2545b813413071e9e890a60c3caa7e066dde48fe763605c348d",
     "type" : "target"
   },
   {
@@ -1146,6 +1481,96 @@
 
               ],
               "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_4::REF_1",
+              "guid" : "PACKAGE-TARGET:RideApacheCore--43D9772F49B52BA3-dynamic::BUILDPHASE_0::1",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_4::REF_2",
+              "guid" : "PACKAGE-TARGET:RideApacheCore--43D9772F49B52BA3-dynamic::BUILDPHASE_0::2",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_4::REF_3",
+              "guid" : "PACKAGE-TARGET:RideApacheCore--43D9772F49B52BA3-dynamic::BUILDPHASE_0::3",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_4::REF_4",
+              "guid" : "PACKAGE-TARGET:RideApacheCore--43D9772F49B52BA3-dynamic::BUILDPHASE_0::4",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_4::REF_5",
+              "guid" : "PACKAGE-TARGET:RideApacheCore--43D9772F49B52BA3-dynamic::BUILDPHASE_0::5",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_4::REF_6",
+              "guid" : "PACKAGE-TARGET:RideApacheCore--43D9772F49B52BA3-dynamic::BUILDPHASE_0::6",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_4::REF_7",
+              "guid" : "PACKAGE-TARGET:RideApacheCore--43D9772F49B52BA3-dynamic::BUILDPHASE_0::7",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_4::REF_8",
+              "guid" : "PACKAGE-TARGET:RideApacheCore--43D9772F49B52BA3-dynamic::BUILDPHASE_0::8",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_4::REF_9",
+              "guid" : "PACKAGE-TARGET:RideApacheCore--43D9772F49B52BA3-dynamic::BUILDPHASE_0::9",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:core::MAINGROUP::REF_4::REF_10",
+              "guid" : "PACKAGE-TARGET:RideApacheCore--43D9772F49B52BA3-dynamic::BUILDPHASE_0::10",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
             }
           ],
           "guid" : "PACKAGE-TARGET:RideApacheCore--43D9772F49B52BA3-dynamic::BUILDPHASE_0",
@@ -1171,7 +1596,7 @@
       "productTypeIdentifier" : "com.apple.product-type.library.dynamic",
       "type" : "standard"
     },
-    "signature" : "61f31ec4a45f233e5341d65b40aecdb6f0d2b55a56e09d283e320a1e0d750cd4",
+    "signature" : "3ceda93f13916243f02338f70d502ed6a6bb38b707d7fdad75b9bbe5e4dc5f05",
     "type" : "target"
   },
   {

@@ -6,14 +6,114 @@
     "pch" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/RideApacheCore-primary-Bridging-header.pch",
     "swift-dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/RideApacheCore-primary.swiftdeps"
   },
-  "/home/luis/Documentos/Proyectos/rideapache/Core/Sources/RideApacheCore/Core.swift" : {
-    "const-values" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Core.swiftconstvalues",
-    "dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Core.d",
-    "diagnostics" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Core.dia",
-    "index-unit-output-path" : "/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Core.o",
-    "llvm-bc" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Core.bc",
-    "object" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Core.o",
-    "swift-dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Core.swiftdeps",
-    "swiftmodule" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Core~partial.swiftmodule"
+  "/home/luis/Documentos/Proyectos/rideapache/Core/Sources/RideApacheCore/BLE/BikeData.swift" : {
+    "const-values" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/BikeData.swiftconstvalues",
+    "dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/BikeData.d",
+    "diagnostics" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/BikeData.dia",
+    "index-unit-output-path" : "/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/BikeData.o",
+    "llvm-bc" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/BikeData.bc",
+    "object" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/BikeData.o",
+    "swift-dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/BikeData.swiftdeps",
+    "swiftmodule" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/BikeData~partial.swiftmodule"
+  },
+  "/home/luis/Documentos/Proyectos/rideapache/Core/Sources/RideApacheCore/BLE/Checksum.swift" : {
+    "const-values" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Checksum.swiftconstvalues",
+    "dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Checksum.d",
+    "diagnostics" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Checksum.dia",
+    "index-unit-output-path" : "/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Checksum.o",
+    "llvm-bc" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Checksum.bc",
+    "object" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Checksum.o",
+    "swift-dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Checksum.swiftdeps",
+    "swiftmodule" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Checksum~partial.swiftmodule"
+  },
+  "/home/luis/Documentos/Proyectos/rideapache/Core/Sources/RideApacheCore/BLE/DashSession.swift" : {
+    "const-values" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/DashSession.swiftconstvalues",
+    "dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/DashSession.d",
+    "diagnostics" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/DashSession.dia",
+    "index-unit-output-path" : "/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/DashSession.o",
+    "llvm-bc" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/DashSession.bc",
+    "object" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/DashSession.o",
+    "swift-dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/DashSession.swiftdeps",
+    "swiftmodule" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/DashSession~partial.swiftmodule"
+  },
+  "/home/luis/Documentos/Proyectos/rideapache/Core/Sources/RideApacheCore/BLE/Frames.swift" : {
+    "const-values" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Frames.swiftconstvalues",
+    "dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Frames.d",
+    "diagnostics" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Frames.dia",
+    "index-unit-output-path" : "/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Frames.o",
+    "llvm-bc" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Frames.bc",
+    "object" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Frames.o",
+    "swift-dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Frames.swiftdeps",
+    "swiftmodule" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Frames~partial.swiftmodule"
+  },
+  "/home/luis/Documentos/Proyectos/rideapache/Core/Sources/RideApacheCore/BLE/Model.swift" : {
+    "const-values" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Model.swiftconstvalues",
+    "dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Model.d",
+    "diagnostics" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Model.dia",
+    "index-unit-output-path" : "/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Model.o",
+    "llvm-bc" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Model.bc",
+    "object" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Model.o",
+    "swift-dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Model.swiftdeps",
+    "swiftmodule" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Model~partial.swiftmodule"
+  },
+  "/home/luis/Documentos/Proyectos/rideapache/Core/Sources/RideApacheCore/BLE/Text.swift" : {
+    "const-values" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Text.swiftconstvalues",
+    "dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Text.d",
+    "diagnostics" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Text.dia",
+    "index-unit-output-path" : "/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Text.o",
+    "llvm-bc" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Text.bc",
+    "object" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Text.o",
+    "swift-dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Text.swiftdeps",
+    "swiftmodule" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Text~partial.swiftmodule"
+  },
+  "/home/luis/Documentos/Proyectos/rideapache/Core/Sources/RideApacheCore/BLE/WriteQueue.swift" : {
+    "const-values" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/WriteQueue.swiftconstvalues",
+    "dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/WriteQueue.d",
+    "diagnostics" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/WriteQueue.dia",
+    "index-unit-output-path" : "/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/WriteQueue.o",
+    "llvm-bc" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/WriteQueue.bc",
+    "object" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/WriteQueue.o",
+    "swift-dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/WriteQueue.swiftdeps",
+    "swiftmodule" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/WriteQueue~partial.swiftmodule"
+  },
+  "/home/luis/Documentos/Proyectos/rideapache/Core/Sources/RideApacheCore/Nav/Guidance.swift" : {
+    "const-values" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Guidance.swiftconstvalues",
+    "dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Guidance.d",
+    "diagnostics" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Guidance.dia",
+    "index-unit-output-path" : "/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Guidance.o",
+    "llvm-bc" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Guidance.bc",
+    "object" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Guidance.o",
+    "swift-dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Guidance.swiftdeps",
+    "swiftmodule" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/Guidance~partial.swiftmodule"
+  },
+  "/home/luis/Documentos/Proyectos/rideapache/Core/Sources/RideApacheCore/Nav/NavController.swift" : {
+    "const-values" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/NavController.swiftconstvalues",
+    "dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/NavController.d",
+    "diagnostics" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/NavController.dia",
+    "index-unit-output-path" : "/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/NavController.o",
+    "llvm-bc" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/NavController.bc",
+    "object" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/NavController.o",
+    "swift-dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/NavController.swiftdeps",
+    "swiftmodule" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/NavController~partial.swiftmodule"
+  },
+  "/home/luis/Documentos/Proyectos/rideapache/Core/Sources/RideApacheCore/Nav/NavParser.swift" : {
+    "const-values" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/NavParser.swiftconstvalues",
+    "dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/NavParser.d",
+    "diagnostics" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/NavParser.dia",
+    "index-unit-output-path" : "/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/NavParser.o",
+    "llvm-bc" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/NavParser.bc",
+    "object" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/NavParser.o",
+    "swift-dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/NavParser.swiftdeps",
+    "swiftmodule" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/NavParser~partial.swiftmodule"
+  },
+  "/home/luis/Documentos/Proyectos/rideapache/Core/Sources/RideApacheCore/Trip/TripTracker.swift" : {
+    "const-values" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/TripTracker.swiftconstvalues",
+    "dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/TripTracker.d",
+    "diagnostics" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/TripTracker.dia",
+    "index-unit-output-path" : "/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/TripTracker.o",
+    "llvm-bc" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/TripTracker.bc",
+    "object" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/TripTracker.o",
+    "swift-dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/TripTracker.swiftdeps",
+    "swiftmodule" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCore-t.build/Objects-normal/x86_64/TripTracker~partial.swiftmodule"
   }
 }
