@@ -1,0 +1,8 @@
+RideApache.apk
+reference/
+dist/
+RideApache/.build/
+RideApache/.swiftpm/
+RideApache/.bsp/
+RideApache/xtool/
+.DS_Store
