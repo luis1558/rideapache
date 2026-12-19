@@ -1,0 +1,4 @@
+module RideApacheCore {
+header "RideApacheCore-Swift.h"
+export *
+}

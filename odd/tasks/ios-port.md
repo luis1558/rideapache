@@ -26,6 +26,12 @@ Analysis of the Android app: `docs/android-analysis.md`. Decompiled source: `ref
 | T6 | S1, S7 | SOS, crash detection (CoreMotion 4 g), fuel, oil, parking, data recorder, técnico page. | — | — |
 | T7 | S3, S4 | Device validation on iPhone via SideStore: background with screen off, real dashboard test per model. | — | — |
 
+## Layout (decided at T2)
+
+- `Core/` — separate SwiftPM package `RideApacheCore`, Foundation only (no Apple frameworks), tested on Linux with `swift test --scratch-path <dir>`. Subfolders per area: `BLE/`, `Nav/`, `Trip/`, `Safety/` (tests mirror under `Core/Tests/RideApacheCoreTests/<Area>/`).
+- `RideApache/` — the xtool app package; depends on `../Core`. Holds CoreBluetooth/CoreLocation/MapKit/SwiftUI glue (compile-checked by `xtool dev build`, not unit-tested).
+- Source of truth for behavior: `docs/android-analysis.md` and `reference/android-decompiled/` (gitignored, local only).
+
 ## Open risks / to verify
 
 - MapKit linking with xtool on Linux (expected fine: part of the iOS SDK).

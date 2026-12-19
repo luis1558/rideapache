@@ -1,0 +1,19 @@
+{
+  "" : {
+    "diagnostics" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCoreTests-test-runner.build/Objects-normal/x86_64/RideApacheCoreTests-test-runner-primary.dia",
+    "emit-module-dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCoreTests-test-runner.build/Objects-normal/x86_64/RideApacheCoreTests-test-runner-primary-emit-module.d",
+    "emit-module-diagnostics" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCoreTests-test-runner.build/Objects-normal/x86_64/RideApacheCoreTests-test-runner-primary-emit-module.dia",
+    "pch" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCoreTests-test-runner.build/Objects-normal/x86_64/RideApacheCoreTests-test-runner-primary-Bridging-header.pch",
+    "swift-dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCoreTests-test-runner.build/Objects-normal/x86_64/RideApacheCoreTests-test-runner-primary.swiftdeps"
+  },
+  "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCoreTests-test-runner.build/DerivedSources/test_entry_point.swift" : {
+    "const-values" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCoreTests-test-runner.build/Objects-normal/x86_64/test_entry_point.swiftconstvalues",
+    "dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCoreTests-test-runner.build/Objects-normal/x86_64/test_entry_point.d",
+    "diagnostics" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCoreTests-test-runner.build/Objects-normal/x86_64/test_entry_point.dia",
+    "index-unit-output-path" : "/RideApacheCore.build/Debug-linux-x86_64/RideApacheCoreTests-test-runner.build/Objects-normal/x86_64/test_entry_point.o",
+    "llvm-bc" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCoreTests-test-runner.build/Objects-normal/x86_64/test_entry_point.bc",
+    "object" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCoreTests-test-runner.build/Objects-normal/x86_64/test_entry_point.o",
+    "swift-dependencies" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCoreTests-test-runner.build/Objects-normal/x86_64/test_entry_point.swiftdeps",
+    "swiftmodule" : "/home/luis/Documentos/Proyectos/rideapache/Core/.build/out/Intermediates.noindex/RideApacheCore.build/Debug-linux-x86_64/RideApacheCoreTests-test-runner.build/Objects-normal/x86_64/test_entry_point~partial.swiftmodule"
+  }
+}

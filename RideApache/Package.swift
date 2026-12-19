@@ -16,9 +16,13 @@ let package = Package(
             targets: ["RideApache"]
         ),
     ],
+    dependencies: [
+        .package(path: "../Core"),
+    ],
     targets: [
         .target(
-            name: "RideApache"
+            name: "RideApache",
+            dependencies: [.product(name: "RideApacheCore", package: "Core")]
         ),
     ]
 )

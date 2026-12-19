@@ -1,0 +1,13 @@
+Target dependency graph (5 targets)
+Target 'AllIncludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'RideApacheCoreTests-product' in project 'RideApacheCore'
+➜ Explicit dependency on target 'RideApacheCoreTests-test-runner' in project 'RideApacheCore'
+➜ Explicit dependency on target 'RideApacheCore-product' in project 'RideApacheCore'
+➜ Explicit dependency on target 'RideApacheCore' in project 'RideApacheCore'
+Target 'RideApacheCore-product' in project 'RideApacheCore'
+➜ Explicit dependency on target 'RideApacheCore' in project 'RideApacheCore'
+Target 'RideApacheCoreTests-test-runner' in project 'RideApacheCore'
+➜ Explicit dependency on target 'RideApacheCoreTests-product' in project 'RideApacheCore'
+Target 'RideApacheCoreTests-product' in project 'RideApacheCore'
+➜ Explicit dependency on target 'RideApacheCore' in project 'RideApacheCore'
+Target 'RideApacheCore' in project 'RideApacheCore' (no dependencies)
