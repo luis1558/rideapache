@@ -209,7 +209,7 @@ Each module's SharedPreferences file and keys:
   - If the "call" switch is on, it then fires `ACTION_CALL` to the first contact, and shows the "SOS ENVIADO" alert on the dash for 8 s.
   - Location comes from `TripTracker.lastLoc(600000)`, else `getLastKnownLocation` over gps, network and fused.
 - **Crash** (`Crash.java`, `$1`, `$2`):
-  - Accelerometer at normal rate. Magnitude/9.80665 ≥ 4.0 g with the bike moving within the last 5 s (speed ≥25 km/h, from `BikeData` if fresh, else GPS) starts the watch.
+  - Accelerometer at normal rate. Magnitude/9.81 ≥ 4.0 g (divisor decoded from float bits 1092416963) with the bike moving within the last 5 s (speed ≥25 km/h, from `BikeData` if fresh, else GPS) starts the watch.
   - The watch runs every 500 ms. If speed stays ≤3 km/h for 3 s it begins the countdown. A 15 s timeout means false alarm.
   - Countdown: 30 s, 1 s tick. The dash shows "CAIDA? SOS EN n S" (alert type `caida`), the phone vibrates (200 ms, or 400 ms under 10 s), and a full-screen "¿Estás bien?" notification with an "Estoy bien" action appears. At 0 it fires `Sos.fire(ctx, true)`.
   - Requires `crash` enabled and at least one contact.
@@ -232,7 +232,7 @@ Each module's SharedPreferences file and keys:
 - **Parking** (`Parking.java`): on disconnect, saves the last fix (≤2 min old) or the best last-known location. It then runs a one-shot GPS refine for 60 s and replaces the stored fix if it is more accurate by a margin or the original is old.
 - **Fuel** (`Fuel.java`):
   - Defaults: tank 12 L (decoded from the decompiled float), 1094713344 as stored, km/L default from 1108082688. **Decode both before porting.**
-  - `fill(liters, price, full)` stores the odometer and updates the remaining litres. If the previous fill was full and this one is full too, it computes km/L and blends it with the old value (about 0.4 old, 0.6 new, from the bit patterns). The result is kept only if it falls between 3 and 40 km/L.
+  - `fill(liters, price, full)` stores the odometer and updates the remaining litres. If the previous fill was full and this one is full too, it computes km/L and blends it with the old value (about 0.4 old, 0.6 new, from the bit patterns). The result is kept only if it is strictly between 8 and 90 km/L (3–40 is the accepted tank size in `setTank`).
   - `rangeKm = leftL × kml`.
   - Alerts: remaining range ≤40 km → "GASOLINA ~n KM" (level 1). ≤15 km → level 2. Each level is shown once per fill, with a local notification.
 - **Oil** (`Oil.java`): `left = last + every − odoKm`. When ≤100 km (alert at most every 2 h), the dash shows "ACEITE EN n KM", or "TOCA CAMBIO ACEITE" at ≤0. "Lo cambié hoy" sets `last` to the current odometer km.
