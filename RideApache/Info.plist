@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>bluetooth-central</string>
+		<string>location</string>
+	</array>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Ride Apache usa Bluetooth para conectarse al tablero de tu moto y mostrar la navegación y los avisos.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Ride Apache usa tu ubicación para la navegación, la velocidad y los viajes.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Ride Apache necesita tu ubicación también con la pantalla apagada para guiarte, registrar el viaje y enviar el SOS con tu posición.</string>
+	<key>NSMotionUsageDescription</key>
+	<string>Ride Apache usa el acelerómetro para detectar una posible caída y avisar a tus contactos de emergencia.</string>
+	<key>NSContactsUsageDescription</key>
+	<string>Ride Apache lee tus contactos para que elijas a quién avisar en caso de emergencia (SOS).</string>
+</dict>
+</plist>
